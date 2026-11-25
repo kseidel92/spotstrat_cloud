@@ -1,7 +1,7 @@
 {
   "version": 2,
   "env": {
-    "HOME_API_URL": "https://interfaces-therapeutic-proper-main.trycloudflare.com"
+    "HOME_API_URL": "https://projectors-inclusion-joke-preliminary.trycloudflare.com"
   },
   "rewrites": [
     {
