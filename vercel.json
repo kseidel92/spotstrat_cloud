@@ -1,7 +1,7 @@
 {
   "version": 2,
   "env": {
-    "HOME_API_URL": "https://conditional-organic-festival-latitude.trycloudflare.com"
+    "HOME_API_URL": "https://gras-strikes-jennifer-blond.trycloudflare.com"
   },
   "rewrites": [
     {
