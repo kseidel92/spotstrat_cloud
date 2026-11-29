@@ -1,7 +1,7 @@
 {
   "version": 2,
   "env": {
-    "HOME_API_URL": "https://touring-permitted-eddie-org.trycloudflare.com"
+    "HOME_API_URL": "https://nerve-creator-pontiac-cultures.trycloudflare.com"
   },
   "rewrites": [
     {
